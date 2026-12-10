@@ -1,4 +1,5 @@
 pydantic-ai
+pydantic-ai-slim[google]
 python-dotenv
 tensorflow>=2.16
 numpy
