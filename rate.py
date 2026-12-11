@@ -7,7 +7,7 @@ def main() -> None:
     if not rows: 
         print("No offers to rate.") 
         return 
-    print("t = interesting, n = not interested, Enter = skip, q = quit\n") 
+    print("y = interesting, n = not interested, Enter = skip, q = quit\n") 
     for row in rows: 
         o = JobOffer.model_validate_json(row["offer_json"]) 
         print(f"{o.title} – {o.company} ({o.seniority}, {o.work_mode}, {o.location or '?'})") 
